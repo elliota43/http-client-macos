@@ -1,0 +1,144 @@
+{
+  "source": "/Users/elliotanderson/Desktop/HttpClient/HttpClient/RequestEditorView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Query Parameters",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 59
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 64
+        }
+      },
+      {
+        "comment": "",
+        "key": "",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 101
+        }
+      },
+      {
+        "comment": "",
+        "key": "Key",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 105
+        }
+      },
+      {
+        "comment": "",
+        "key": "Value",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 108
+        }
+      },
+      {
+        "comment": "",
+        "key": "Type",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 128
+        }
+      },
+      {
+        "comment": "",
+        "key": "",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 133
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add to",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 178
+        }
+      },
+      {
+        "comment": "",
+        "key": "Request Headers",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 235
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 240
+        }
+      },
+      {
+        "comment": "",
+        "key": "",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 277
+        }
+      },
+      {
+        "comment": "",
+        "key": "Key",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 281
+        }
+      },
+      {
+        "comment": "",
+        "key": "Value",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 284
+        }
+      },
+      {
+        "comment": "",
+        "key": "Request Body",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 304
+        }
+      },
+      {
+        "comment": "",
+        "key": "Format JSON (⌘⇧F)",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 313
+        }
+      },
+      {
+        "comment": "",
+        "key": "Format JSON",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 310
+        }
+      },
+      {
+        "comment": "",
+        "key": "Enter request body (JSON, XML, plain text, etc.)",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 327
+        }
+      }
+    ]
+  },
+  "version": 1
+}

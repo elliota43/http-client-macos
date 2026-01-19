@@ -1,0 +1,240 @@
+{
+  "source": "/Users/elliotanderson/Desktop/HttpClient/HttpClient/ContentView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Request Name",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 59
+        }
+      },
+      {
+        "comment": "",
+        "key": "More Options",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 140
+        }
+      },
+      {
+        "comment": "",
+        "key": "No environments",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 75
+        }
+      },
+      {
+        "comment": "",
+        "key": "Manage Environments...",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 68
+        }
+      },
+      {
+        "comment": "",
+        "key": "No Environment",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 97
+        }
+      },
+      {
+        "comment": "",
+        "key": "Save Request",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 112
+        }
+      },
+      {
+        "comment": "",
+        "key": "Duplicate Request",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 117
+        }
+      },
+      {
+        "comment": "",
+        "key": "Format JSON Body",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 124
+        }
+      },
+      {
+        "comment": "",
+        "key": "Copy Response",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 130
+        }
+      },
+      {
+        "comment": "",
+        "key": "HTTP Method",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 179
+        }
+      },
+      {
+        "comment": "",
+        "key": "Send Request (⌘↩)",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 237
+        }
+      },
+      {
+        "comment": "",
+        "key": "Enter request URL",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 184
+        }
+      },
+      {
+        "comment": "",
+        "key": "",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 190
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sending...",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 218
+        }
+      },
+      {
+        "comment": "",
+        "key": "Send",
+        "location": {
+          "startingColumn": 63,
+          "startingLine": 218
+        }
+      },
+      {
+        "comment": "",
+        "key": "New Environment",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 358
+        }
+      },
+      {
+        "comment": "",
+        "key": "Manage Environments",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 297
+        }
+      },
+      {
+        "comment": "",
+        "key": "Environments",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 315
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select an environment",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 350
+        }
+      },
+      {
+        "comment": "",
+        "key": "Environment Name",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 359
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 360
+        }
+      },
+      {
+        "comment": "",
+        "key": "Create",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 363
+        }
+      },
+      {
+        "comment": "",
+        "key": "Define variables to use in requests with {{variableName}}",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 385
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add Variable",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 395
+        }
+      },
+      {
+        "comment": "",
+        "key": "No variables yet",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 408
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add Variable",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 414
+        }
+      },
+      {
+        "comment": "",
+        "key": "",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 423
+        }
+      },
+      {
+        "comment": "",
+        "key": "Key",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 430
+        }
+      },
+      {
+        "comment": "",
+        "key": "Value",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 436
+        }
+      }
+    ]
+  },
+  "version": 1
+}

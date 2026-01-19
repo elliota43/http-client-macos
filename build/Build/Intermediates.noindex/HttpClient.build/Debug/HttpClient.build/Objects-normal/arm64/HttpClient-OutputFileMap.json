@@ -1,0 +1,109 @@
+{
+  "" : {
+    "diagnostics" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/HttpClient-primary.dia",
+    "emit-module-dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/HttpClient-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/HttpClient-primary-emit-module.dia",
+    "pch" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/HttpClient-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/HttpClient-primary.swiftdeps"
+  },
+  "/Users/elliotanderson/Desktop/HttpClient/HttpClient/ContentView.swift" : {
+    "const-values" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/elliotanderson/Desktop/HttpClient/HttpClient/HttpClientApp.swift" : {
+    "const-values" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/HttpClientApp.swiftconstvalues",
+    "dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/HttpClientApp.d",
+    "diagnostics" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/HttpClientApp.dia",
+    "index-unit-output-path" : "/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/HttpClientApp.o",
+    "llvm-bc" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/HttpClientApp.bc",
+    "object" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/HttpClientApp.o",
+    "swift-dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/HttpClientApp.swiftdeps",
+    "swiftmodule" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/HttpClientApp~partial.swiftmodule"
+  },
+  "/Users/elliotanderson/Desktop/HttpClient/HttpClient/Models.swift" : {
+    "const-values" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/Models.swiftconstvalues",
+    "dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/Models.d",
+    "diagnostics" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/Models.dia",
+    "index-unit-output-path" : "/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/Models.o",
+    "llvm-bc" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/Models.bc",
+    "object" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/Models.o",
+    "swift-dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/Models.swiftdeps",
+    "swiftmodule" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/Models~partial.swiftmodule"
+  },
+  "/Users/elliotanderson/Desktop/HttpClient/HttpClient/NetworkService.swift" : {
+    "const-values" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/NetworkService.swiftconstvalues",
+    "dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/NetworkService.d",
+    "diagnostics" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/NetworkService.dia",
+    "index-unit-output-path" : "/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/NetworkService.o",
+    "llvm-bc" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/NetworkService.bc",
+    "object" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/NetworkService.o",
+    "swift-dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/NetworkService.swiftdeps",
+    "swiftmodule" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/NetworkService~partial.swiftmodule"
+  },
+  "/Users/elliotanderson/Desktop/HttpClient/HttpClient/PersistenceService.swift" : {
+    "const-values" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/PersistenceService.swiftconstvalues",
+    "dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/PersistenceService.d",
+    "diagnostics" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/PersistenceService.dia",
+    "index-unit-output-path" : "/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/PersistenceService.o",
+    "llvm-bc" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/PersistenceService.bc",
+    "object" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/PersistenceService.o",
+    "swift-dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/PersistenceService.swiftdeps",
+    "swiftmodule" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/PersistenceService~partial.swiftmodule"
+  },
+  "/Users/elliotanderson/Desktop/HttpClient/HttpClient/RequestEditorView.swift" : {
+    "const-values" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/RequestEditorView.swiftconstvalues",
+    "dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/RequestEditorView.d",
+    "diagnostics" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/RequestEditorView.dia",
+    "index-unit-output-path" : "/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/RequestEditorView.o",
+    "llvm-bc" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/RequestEditorView.bc",
+    "object" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/RequestEditorView.o",
+    "swift-dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/RequestEditorView.swiftdeps",
+    "swiftmodule" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/RequestEditorView~partial.swiftmodule"
+  },
+  "/Users/elliotanderson/Desktop/HttpClient/HttpClient/RequestViewModel.swift" : {
+    "const-values" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/RequestViewModel.swiftconstvalues",
+    "dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/RequestViewModel.d",
+    "diagnostics" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/RequestViewModel.dia",
+    "index-unit-output-path" : "/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/RequestViewModel.o",
+    "llvm-bc" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/RequestViewModel.bc",
+    "object" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/RequestViewModel.o",
+    "swift-dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/RequestViewModel.swiftdeps",
+    "swiftmodule" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/RequestViewModel~partial.swiftmodule"
+  },
+  "/Users/elliotanderson/Desktop/HttpClient/HttpClient/ResponseView.swift" : {
+    "const-values" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/ResponseView.swiftconstvalues",
+    "dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/ResponseView.d",
+    "diagnostics" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/ResponseView.dia",
+    "index-unit-output-path" : "/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/ResponseView.o",
+    "llvm-bc" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/ResponseView.bc",
+    "object" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/ResponseView.o",
+    "swift-dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/ResponseView.swiftdeps",
+    "swiftmodule" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/ResponseView~partial.swiftmodule"
+  },
+  "/Users/elliotanderson/Desktop/HttpClient/HttpClient/SidebarView.swift" : {
+    "const-values" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/SidebarView.swiftconstvalues",
+    "dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/SidebarView.d",
+    "diagnostics" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/SidebarView.dia",
+    "index-unit-output-path" : "/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/SidebarView.o",
+    "llvm-bc" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/SidebarView.bc",
+    "object" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/SidebarView.o",
+    "swift-dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/SidebarView.swiftdeps",
+    "swiftmodule" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/SidebarView~partial.swiftmodule"
+  },
+  "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/elliotanderson/Desktop/HttpClient/build/Build/Intermediates.noindex/HttpClient.build/Debug/HttpClient.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  }
+}
